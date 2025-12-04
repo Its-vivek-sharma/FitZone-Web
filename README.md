@@ -1,6 +1,9 @@
 **⚠️ PROPRIETARY SOFTWARE ⚠️**  
 No commercial use, distribution, or modification permitted without written consent. See [LICENSE](LICENSE) for details.
 
+<a href="https://buymeacoffee.com/vivek.raj" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="195" height="55"></a>
+
+
 # 🏋️ FitZone - Gym Management System
 
 A complete, modern Gym Management System built with HTML, CSS, JavaScript, PHP, and MySQL. Features a beautiful, responsive UI with smooth animations and comprehensive admin/user management capabilities.
