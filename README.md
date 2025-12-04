@@ -9,7 +9,7 @@ No commercial use, distribution, or modification permitted without written conse
 A complete, modern Gym Management System built with HTML, CSS, JavaScript, PHP, and MySQL. Features a beautiful, responsive UI with smooth animations and comprehensive admin/user management capabilities.
 
 ---
-## 🚀 Demo Video <a href="https://raw.githubusercontent.com/Its-vivek-sharma/FitZone-Web/main/Gym-Management-System-Preview.mp4">here</a>
+## 🚀 Demo Video <a href="https://github.com/Its-vivek-sharma/FitZone-Web/blob/main/Gym-Management-System-Preview.mp4">here</a>
 
 <div align="center">
 <video poster="https://via.placeholder.com/800x450/FFDD00/000000?text=Demo+Loading..." width="100%" max-width="800px" controls>
