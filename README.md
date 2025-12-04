@@ -1,4 +1,6 @@
-**Warning: Proprietary code. No commercial use permitted without written consent from the author.**
+**⚠️ PROPRIETARY SOFTWARE ⚠️**  
+No commercial use, distribution, or modification permitted without written consent. See [LICENSE](LICENSE) for details.
+
 # 🏋️ FitZone Gym Management System
 
 A complete, modern Gym Management System built with HTML, CSS, JavaScript, PHP, and MySQL. Features a beautiful, responsive UI with smooth animations and comprehensive admin/user management capabilities.
@@ -541,7 +543,8 @@ For any issues or questions:
 
 ## 📄 License
 
-Proprietary code. No commercial use permitted without written consent from the author.
+**⚠️ PROPRIETARY SOFTWARE ⚠️**  
+No commercial use, distribution, or modification permitted without written consent. See [LICENSE](LICENSE) for details.
 
 ## 👨‍💻 Developer Notes
 
